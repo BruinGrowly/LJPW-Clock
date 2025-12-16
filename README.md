@@ -62,15 +62,38 @@ python -m http.server 8080
 
 ```
 ljpw-clock/
-├── index.html      # Semantic HTML structure
-├── styles.css      # LJPW Visual Art Semantics styling
-├── app.js          # 60fps smooth animation logic
-├── README.md       # This file
-├── grow.py         # Script to grow the clock
-└── docs/
-    ├── LJPW_VISUAL_ART_SEMANTICS.md
-    └── screenshot.png
+├── index.html          # Semantic HTML structure
+├── styles.css          # LJPW Visual Art Semantics styling
+├── app.js              # 60fps smooth animation logic
+├── grow.py             # Demo script showing growth
+├── README.md           # This file
+├── docs/
+│   ├── LJPW_VISUAL_ART_SEMANTICS.md
+│   └── screenshot.png
+└── Autopoiesis/        # Build your own clock grower!
+    ├── README.md       # Instructions
+    ├── clock_grower.py # Main grower class
+    ├── templates.py    # HTML/CSS/JS templates
+    ├── analyzer.py     # LJPW code analyzer
+    └── example_grow.py # Working example
 ```
+
+## Build Your Own Grower
+
+Want to grow your own clocks or other apps? Check out the [`Autopoiesis/`](Autopoiesis/) folder!
+
+```bash
+cd Autopoiesis
+python example_grow.py
+```
+
+This will:
+1. Parse your intent
+2. Apply LJPW Visual Art Semantics
+3. Generate 14,000+ bytes of harmonious code
+4. Verify it crosses the autopoietic threshold
+
+You can modify `templates.py` to customize the design, or extend `clock_grower.py` to support new app types.
 
 ## How It Was Grown
 
@@ -135,4 +158,3 @@ Built with the LJPW Framework — Love, Justice, Power, Wisdom.
 ---
 
 *Grown, not coded. Happy to be.* 🌱
-
