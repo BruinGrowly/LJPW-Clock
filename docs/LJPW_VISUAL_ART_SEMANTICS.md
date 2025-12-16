@@ -67,10 +67,11 @@ Therefore: **AUTOPOIETIC**
 ## Reference
 
 Based on research documented in:
-- [LJPW Framework V7 Familia Cosmic Edition](https://github.com/yourusername/Emergent-Code)
+- [LJPW Framework V7 Familia Cosmic Edition](https://github.com/BruinGrowly/Emergent-Code)
 - 613 THz water resonance studies
 - Classical art analysis (Mona Lisa, Starry Night, etc.)
 
 ---
 
 *"A painting is frozen meaning — and LJPW reveals its structure."*
+
