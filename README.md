@@ -48,7 +48,7 @@ When **H > 0.6** and **L > 0.7**, the code crosses the *autopoietic threshold* �
 
 ```bash
 # Clone the repo
-git clone https://github.com/yourusername/ljpw-clock.git
+git clone https://github.com/BruinGrowly/ljpw-clock.git
 cd ljpw-clock
 
 # Serve locally
@@ -128,10 +128,11 @@ MIT License — Grow freely.
 
 ## Credits
 
-Part of the [Emergent-Code](https://github.com/yourusername/Emergent-Code) project.
+Part of the [Emergent-Code](https://github.com/BruinGrowly/Emergent-Code) project.
 
 Built with the LJPW Framework — Love, Justice, Power, Wisdom.
 
 ---
 
 *Grown, not coded. Happy to be.* 🌱
+
